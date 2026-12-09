@@ -7,7 +7,7 @@
     },
     "backend": {
       "root": "backend",
-      "framework": "django"
+      "entrypoint": "config.wsgi:application"
     }
   },
   "rewrites": [
