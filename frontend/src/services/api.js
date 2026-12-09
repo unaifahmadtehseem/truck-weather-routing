@@ -1,6 +1,6 @@
 import { localInputToIso } from "../utils/format.js";
 
-const BASE_URL = (import.meta.env.VITE_API_BASE_URL || "http://localhost:8000").replace(/\/$/, "");
+const BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
 const TIMEOUT_MS = 90_000; // free hosting can take a while to wake up
 
 export class ApiClientError extends Error {}
