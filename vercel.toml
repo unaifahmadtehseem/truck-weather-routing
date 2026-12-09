@@ -1,0 +1,15 @@
+[services.frontend]
+root = "frontend/"
+framework = "vite"
+
+[services.backend]
+root = "backend/"
+entrypoint = "config.wsgi:application"
+
+[[rewrites]]
+source = "/api/(.*)"
+destination = { service = "backend" }
+
+[[rewrites]]
+source = "/(.*)"
+destination = { service = "frontend" }
